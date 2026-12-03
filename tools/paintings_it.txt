@@ -1,0 +1,163 @@
+# Italian for the jigsaw paintings: number | title | story | date (only where "c. 1831" style does not apply).
+# The stories translate the museum's own text in tools/painting_facts.json. Nothing here is invented.
+# A story of "-" drops the museum's text in both languages: it was cut off, or too grim for a win message.
+0|Fiori di primavera|Si racconta che Monet abbia detto: «Forse devo ai fiori l'essere diventato pittore». Dipinse quest'opera nel 1864, il primo anno fecondo della sua carriera.
+1|Il giardino della famiglia Rousseau|James Ensor dipinse in molti stili e tecniche diverse, con soggetti che vanno da paesaggi realistici come questo a scene fantastiche tratte dalla letteratura e dal teatro. Amava dipingere anche il mare di Ostenda, in Belgio, la sua città.
+2|Paesaggio del Prater|Waldmüller, ricordato come uno dei più importanti paesaggisti austriaci, si pagò i primi studi dipingendo figurine per dolci e ritratti in miniatura, insegnando ai bambini e disegnando scenografie teatrali.
+4|Rovina sul mare|Chi viveva in questa villa in rovina su una spiaggia solitaria? L'inquietante dipinto di Böcklin sembra chiederci la storia dell'edificio e le cause della sua rovina. Abitata dal passato, la scena contiene anche presagi di pericoli futuri.
+5|L'incendio delle Camere dei Lord e dei Comuni, 16 ottobre 1834|Turner dipinse due versioni di questo evento. Quella di Cleveland guarda l'incendio lungo il fiume, dalla riva sud-est del Tamigi; la seconda, al Philadelphia Museum of Art, lo guarda dalla riva di fronte al ponte di Westminster.
+6|Bassa marea a Pourville, presso Dieppe, 1882|Le sottili pennellate nere lungo il bordo dell'acqua, ai piedi della scogliera, sono bagnanti.
+7|Un costruttore di barche|L'oggetto che l'uomo tiene nella mano destra è un compasso da disegno.
+8|I grandi platani (Stradini a Saint-Rémy)|Van Gogh a volte faceva quelle che chiamava «ripetizioni»: dipingeva di nuovo lo stesso soggetto con la stessa composizione. Di questo quadro esiste una ripetizione, oggi alla Phillips Collection di Washington. Le ricerche dei restauratori hanno mostrato che la prima versione è quella di Cleveland.
+9|Natura morta con frutta|Questa composizione contiene molti elementi che mostrano l'abilità tecnica di Preyer.
+11|Veduta panoramica delle Alpi, i Dents du Midi|Questo dipinto tardo e non finito rivela alcune tecniche di Courbet. In cima alle montagne si vede come pennellate diverse e colore steso spesso distinguano la materia delle nuvole da quella della neve.
+12|Mercato del pesce|Pissarro dipinse quest'opera da una camera d'albergo ai piani alti, a Dieppe. In quel periodo soffriva di un'infezione agli occhi che tornava spesso e gli impediva di lavorare all'aperto.
+13|Il fazzoletto rosso|La mantella rossa della signora Monet porta lo sguardo oltre il vetro della porta-finestra e coglie la sua occhiata, un breve momento fermato nel tempo. Questo quadro era molto caro a Monet, che lo tenne con sé per tutta la vita.
+14|Il campo di stoppie|Il cognome dell'artista, Dearth, in inglese fa rima con «earth», terra.
+15|Fiori in un bicchiere|Lumache, farfalle, falene, libellule e altri insetti rendono viva questa «natura morta»!
+16|La Madre benedetta|George Hitchcock decise di studiare arte a Parigi dopo aver fatto l'avvocato per cinque anni. Alla fine si stabilì in Olanda, dove dipinse questa madre contadina olandese che tiene in braccio il suo bambino, in posa in un giardino.
+17|Madonna col Bambino in un paesaggio|Tra i primi artisti del Nord Europa a studiare a Roma, Gossaert tornò a nord per servire in diverse corti tedesche e fiamminghe, portando con sé le idee del Rinascimento italiano.
+18|Natura morta con melone|Ogni pesca, lampone e castagna di questa composizione è dipinto da un'angolazione diversa.
+19|Ritratto di re Carlo II d'Inghilterra|Carlo indossa una tipica armatura da corazziere francese, fatta per la cavalleria. Lo stile indica che fu realizzata intorno al 1630 e fu probabilmente un dono, perché a quel tempo Carlo era un neonato.
+20|Veduta di Emmerich|I dipinti di Jan van Goyen, semplici solo in apparenza, registrano impressioni molto realistiche del tempo atmosferico, dello spazio e del gioco mutevole tra terra, acqua, luce e aria.
+21|Caffè di notte|Il poeta francese Guillaume Apollinaire spinse l'artista a cambiare nome in Marcoussis, come un paese a sud di Parigi. L'artista era nato a Varsavia, in Polonia, come Louis Casimir Ladislas Markus, e si trasferì a Parigi nel 1903.
+22|Alberi su un pendio roccioso|Prima di diventare pittore, Durand disegnava banconote per il governo federale.
+23|Jeremiah Belknap|Badger era anche vetraio, l'artigiano che monta i vetri di porte e finestre.
+24|Arco naturale, Sorrento|
+25|Paesaggio con san Giovanni Battista|Questo quadro è un esempio del cosiddetto «paesaggio del mondo», termine coniato dagli storici dell'arte per un tipo di pittura di paesaggio nordica con un vasto panorama e un soggetto religioso in primo piano.
+26|Contadini addormentati presso i campi (Parabola della zizzania)|Nel Seicento i capi protestanti condannavano le immagini, convinti che solo una lettura rigorosa delle Scritture portasse alla salvezza. Per questo i protestanti in genere non commissionavano immagini religiose.
+27|Vaso di fiori|Redon tornò al tema dei fiori molte volte nella sua carriera. Il suo interesse per le piante nacque forse dall'amico e maestro Armand Clavaud, botanico e illustratore che viveva a Bordeaux, la città di Redon.
+28|La Sacra Famiglia sui gradini|Poussin metteva piccoli modelli di cera in una scatola con dei fori per studiare gli effetti della luce.
+29|Paesaggio bretone|Verkade dipinse molti paesaggi, compreso un fondale per uno spettacolo di marionette intitolato «Les Sept Princesses» (Le sette principesse).
+30|Natura morta con aringhe|Chardin rifletté a lungo sull'atto di osservare.
+31|La vecchia strada per il mare|Chase amava i cani grandi: ebbe un levriero, un borzoi e un levriero irlandese.
+32|La costruzione della diga|L'artista era il quattordicesimo di sedici figli.
+33|Studio, North Conway, New Hampshire|North Conway, nel New Hampshire, si presenta come la culla dello sci americano.
+34|Piccola cascata in un bosco con un faggio morto|Jacob van Ruisdael si ispirava ad alberi in vari stadi di decadimento, osservati dal vero.
+36|La montagna Sainte-Victoire|Cézanne fece 36 dipinti e 45 acquerelli della montagna Sainte-Victoire. Questo soggetto lo occupava di continuo, e dipinse la montagna più e più volte fino alla morte.
+37|Il molo di Deauville|Questo dipinto tratta un tema frequente nell'arte matura di Eugène Boudin: le navi in porto. Di solito Boudin non mostrava la vita commerciale o il lavoro degli uomini intorno alle navi; sembrava cercare sempre un'atmosfera di calma, armonia e luce.
+38|Cinghiali nella neve|
+39|Ritorno dai campi|Questa visione idealizzata della nobile vita contadina fu dipinta in un periodo di forte industrializzazione in Francia, accompagnato da crisi economica e abbandono delle fattorie.
+40|Fiori di orchidea|Dieci anni dopo aver dipinto «Fiori di orchidea», l'artista Martin Johnson Heade si sposò, a 64 anni.
+41|Dichiarazione d'amore|La «fête galante» (festa galante) è un genere di pittura inventato in Francia nei primi anni del Settecento, con soggetti sospesi tra fantasia e realtà.
+42|Paesaggio roccioso e boscoso con valletta e chiusa|Gainsborough collezionava i paesaggi olandesi e ne traeva ispirazione.
+43|Natura morta|
+45|Il ruscello|Cézanne faceva di rado schizzi preparatori per i suoi quadri. Le forme sulla tela nascono dai contrasti di tono e dalla sensazione del colore.
+46|Veduta del villaggio di Eemnes|
+47|La spiaggia di Deauville|Boudin fa sentire il vento dipingendo il vestito azzurro che svolazza, la persona che cammina piegata a sinistra, le creste bianche sull'acqua e l'inclinazione delle vele della barca in lontananza.
+48|Abeti e nuvole di tempesta|Esistono più di 40 specie di abeti.
+49|Brocca d'argento, prosciutto e frutta|Guarda bene: la superficie lucente della brocca d'argento riflette un ritratto dell'artista al cavalletto.
+50|Costruzione di una ferrovia sopraelevata: ponte sul Cours de Vincennes|Ideata nel 1851, dopo l'ascesa al potere di Napoleone III, la ferrovia intorno a Parigi doveva trasportare merci e, in seguito, passeggeri. Era una nuova comodità, ma servivano misure per la sicurezza del resto del traffico.
+51|Tempesta in montagna|La spettacolare casa e studio di Church, chiamata Olana, è conservata come sito storico dello Stato di New York.
+52|Giornata grigia sulla baia|Prima di diventare artista di professione, William Merritt Chase si arruolò per breve tempo nella Marina degli Stati Uniti.
+53|Madre povera con bambino in inverno|Molto ammirato da scrittori e riformatori sociali, Octave Tassaert illustrò libri di autori celebri come Alexandre Dumas padre e Victor Hugo.
+54|Paesaggio con mulino a vento|Guarda bene il campo di fronte al mulino: i teli di lino bianco vengono sbiancati al sole, un procedimento che richiedeva diversi mesi.
+55|Fiori in un vaso|Con pochi fiori Verelst creò una composizione di grande raffinatezza ed equilibrio. Una semplice ampolla di vetro contiene una grande rosa, un anemone rosso e un narciso bianco sfumato di rosa.
+57|Natura morta|Quest'opera, che unisce elementi a due e a tre dimensioni, sfida l'idea antica che un'opera d'arte debba essere fatta di un solo materiale.
+59|Caccia presso il castello di Hartenfels|Uomini, cani e cervi sono quasi tutte le creature di questa scena affollata, ma non tutte! Guarda bene sullo sfondo e troverai un orso e tre cinghiali.
+60|Romaine Lacaux|Figlio di un povero sarto di Limoges, Renoir cominciò la sua carriera artistica a 13 anni come apprendista di un pittore di porcellane.
+61|Il Palazzo Ducale, Venezia|A diciassette anni Bonington cominciò a insegnare disegno di precisione all'École des Beaux-Arts di Parigi, e fu decisivo nel portare in Francia aspetti dello stile inglese.
+62|Natura morta con gamberi, ostriche e frutta|La ciotola di porcellana di questo dipinto veniva molto probabilmente dalla Cina. I disordini politici in Cina fermarono quasi del tutto l'arrivo di ceramiche in Occidente entro gli anni 1640, perciò la ciotola doveva valere almeno quanto l'oggetto d'oro sul tavolo.|fine Seicento o inizio Settecento
+64|Marina|Insegnante d'arte per lunghi anni e amatissimo, William Merritt Chase disse una volta scherzando: «Credo di essere il padre di più figli d'arte di qualsiasi altro maestro».
+65|Murol nella neve|
+66|Campo con giovani alberi in primo piano|Mondrian scrisse molto ed era attratto dagli studi spirituali; credeva che arte e filosofia fossero profondamente legate.
+67|Autoritratto|In questo autoritratto Le Page dipinge la sua specialità: i fiori.
+68|La Cervara, campagna romana|Nel 1845 il poeta francese Charles Baudelaire proclamò Corot il primo pittore del paesaggio moderno.
+70|Ritratto di un «vecchio capitano di mare»|-|inizio Novecento
+71|Il fiume|
+73|Natura morta con carne, pesce, verdura e frutta|Hulsdonck ha pensato anche ai condimenti: burro, limone, prezzemolo per i piedini e un po' di senape per il prosciutto.
+74|Contessa Széchenyi|Questo ritratto è tipico della pittura a Vienna tra il 1815 e il 1865, il periodo detto Biedermeier, in cui il governo asburgico favoriva immagini positive della vita e della cultura viennese.
+75|Una vocazione|Seduta su un gradino di pietra in campagna, una bambina ha capito che la sua vocazione è fare l'artista. Bouguereau era famoso per il suo modo nuovo di ritrarre i bambini.
+76|Una casetta nel bosco|Sullo sfondo di questo dipinto si trova un mulino a vento, simbolo importante dell'identità olandese.
+77|Ritratto della marchesa d'Aguirandes|Come molti ritrattisti francesi dell'ancien régime, François-Hubert Drouais era abile nel velare i difetti fisici dei suoi modelli.
+78|Natura morta con verdure, pernice e brocca|In questo dipinto Cals mette perfino la brocca di metallo con il liquido in cui cuocerà la «perdrix au chou» (pernice con cavolo).
+80|Margine del bosco presso L'Hermitage, Pontoise|Una capra vista di spalle, accanto alla figura in blu sdraiata sull'erba, invita chi guarda a entrare in questo luogo sereno e bello.
+81|Il grande albero|Gauguin dispone quattro donne in fila, come in un fregio, al riparo sotto le foglie verde scuro di un grande albero, mentre le foglie del secondo albero aggiungono un motivo decorativo al tetto di paglia rosa. Con il pennello coglie i contrasti del clima tropicale e manda chi guarda all'ombra fresca, lontano dal sole caldo.
+82|Cesto di prugne|L'artista dipinse un quadro compagno di questo: un piatto di pesche e un ramo di ciliegie.
+83|Paesaggio alpino: la Handegg, Svizzera|Nel 1851 Gérôme decorò un vaso per l'imperatore Napoleone III di Francia, che fu offerto al principe Alberto d'Inghilterra e oggi fa parte della Collezione Reale a St James's Palace, a Londra.|anni 1850
+84|Rose in un vaso|Renoir cantava benissimo e voleva fare il musicista, ma per motivi economici lasciò la scuola a tredici anni per lavorare come apprendista pittore in una fabbrica di porcellane.
+85|Il curioso|-
+86|Paesaggio presso Parigi|Il luogo di questa scena, probabilmente vicino a Parigi, non è stato identificato con certezza. A differenza di quasi tutti i pittori del suo tempo, Michel non andò mai in Italia e dipinse solo luoghi della Francia.
+87|Molo deserto (Il vecchio mulino a Cos Cob)|Cos Cob è un quartiere di Greenwich, nel Connecticut, lungo il fiume Mianus.|prima del 1899
+88|Alberi e ruscello su un pendio|Questo schizzo a olio fu fatto probabilmente durante un viaggio nel Massachusetts nell'estate del 1853.
+89|Cristo e la Vergine nella casa di Nazaret|Zurbarán, che dipingeva anche nature morte, inclina il piano del tavolo per mettere in risalto i libri e i frutti simbolici.
+90|Cascata Feige (Feigefossen), Lysterfjord, Norvegia|Sullo sfondo di una magnifica parete di montagna, la cascata si getta in un ampio fiordo che si allunga per quasi 110 chilometri (70 miglia) prima di arrivare all'oceano, poco a nord di Bergen, la città di Dahl.
+91|Mucche in un campo||-
+92|Ritratto di Mary Wise|Il ritratto mostra Mary a vent'anni e poco più, con i capelli incipriati di grigio secondo la moda.
+93|La cacciata di Adamo ed Eva|Un rinnovato interesse per l'arte religiosa nella Gran Bretagna di metà Ottocento portò John Faed a visitare la Palestina nel 1857.|anni 1880
+95|Rive dell'Oise all'alba|Hayet fu molto lodato dalla critica per l'idea originale di una tavola dei colori neoimpressionista che comprende i toni di grigio.
+96|Processione o Pardon a Perros-Guirec|Un «pardon» è una cerimonia che si tiene nel giorno della festa del santo patrono di una chiesa, spesso seguita da una processione.
+97|Ritratto del colonnello Charles Heathcote|I pochi ritratti a figura intera di piccolo formato che Wright dipinse all'inizio della carriera contengono i suoi primi esperimenti di pittura di paesaggio.
+98|La Sacra Famiglia con Maria Maddalena|Il corpo di Gesù Bambino, che quasi si solleva in aria, accentua ancora di più l'atmosfera eterea in cui si trova la Sacra Famiglia.
+99|The Clove: una tempesta nei monti Catskill|
+100|La spigolatrice stanca|Breton si sentiva legato alla vita contadina, essendo cresciuto in un piccolo paese di lavoratori dei campi; ma la posizione del padre, amministratore dei beni di un duca, gli permise di ricevere un'educazione artistica classica.
+101|Nostra Signora del Buon Consiglio|Questo dipinto raffigura, in modo libero e inventivo, una vera cappella dell'antico Collegio Imperiale dei Gesuiti a Madrid, che ospitava una Madonna col Bambino in legno dorato e dipinto, oggetto di devozione popolare.
+102|Moses Seymour Jr.|Questo dipinto è passato di generazione in generazione nella famiglia dell'uomo ritratto, finché fu donato al museo.
+104|Autunno, un sentiero nel bosco|Gifford Pinchot, che prese il nome dall'artista, fu il primo capo del Servizio forestale degli Stati Uniti.
+105|Riposo durante la fuga in Egitto|Lorrain ambientò questo episodio biblico del Medio Oriente nella campagna romana.|inizio anni 1640
+106|Marie-Yolande de Fitz-James|Fantin-Latour, noto per i ritratti e le nature morte di fiori, non condivise mai le idee artistiche dei suoi amici e contemporanei, gli impressionisti. Rimase un pittore accademico tradizionale per tutta la carriera, e lo stile di questo ritratto riflette il romanticismo di una generazione precedente.
+107|Una tempesta dietro l'isola di Wight|-|circa 1790
+108|Châteauvieux-sur-Suran|Figlio di un mercante, Ponthus-Cinier fu uno dei principali artisti della Scuola di Lione e dipinse vedute neoclassiche della campagna intorno a Lione e della regione alpina vicino al confine svizzero.
+110|Riposo durante la fuga in Egitto|Attribuito in passato al pittore francese Simon Vouet (1590-1649), il «Riposo durante la fuga in Egitto» solo di recente è stato assegnato a Poërson, collaboratore e seguace di Vouet.
+111|Premura materna|-
+112|Uva spina su un tavolo|Coorte lavorò a Middelburg, ricca città marinara nel sud dei Paesi Bassi, che favoriva uno studio poetico, scientifico e spirituale del mondo naturale.
+113|Ritratto di giovane|Come altri dipinti della bottega dei Dossi, quest'opera comunica la posizione sociale e la sicurezza dell'uomo ritratto. Tiene in mano una lettera stropicciata scritta in italiano.
+114|Autoritratto|Nato in un piccolo paese del Belgio, Paelinck frequentò da ragazzo un'accademia di disegno locale.
+115|Nella foresta|-
+116|Paesaggio con viaggiatori|Swanevelt ebbe un ruolo importante nello sviluppo della pittura di paesaggio del Seicento a Roma. Spesso considerato un seguace di Claude Lorrain (1600-1682), con cui divise per breve tempo una casa, oggi la maggior parte degli studiosi crede che l'influenza fosse reciproca.|anni 1630
+117|Casa del giardiniere ad Antibes|Monet dipinse 35 tele durante il suo soggiorno ad Antibes, da gennaio a maggio del 1888.
+118|La Loira a Nevers|
+119|Scena d'autunno negli Adirondack|L'artista era il nonno dello scrittore E. B. White.
+120|La Sacra Famiglia|Opera degli ultimi anni di Gandolfi, «La Sacra Famiglia» fu esposta nel 1776 a Bologna, durante la festa religiosa nella chiesa di San Procolo.
+121|La Senna a Bas-Meudon|Il collega Édouard Manet considerava Jongkind il «padre della pittura di paesaggio moderna».
+123|Ville a Trouville|Oltre a fare l'artista, Caillebotte era un velista premiato e progettava da sé le sue barche da regata.
+124|Frutteto|Il collega Maurice Denis annotò nel suo diario che Vuillard badava poco alla teoria dei colori. In questo dipinto Vuillard usò colori vicini tra loro nel cerchio cromatico, come arancione, giallo e verde, invece di accostare colori complementari.
+125|Ricordo di un «ballo internazionale» (Ritratto di Miss Kathleen Bruce)|La donna ritratta è Miss Kathleen Bruce, poi Lady Scott, vedova dell'esploratore antartico Sir Robert F. Scott.
+126|Un tranquillo abbeveratoio: scena ampia e sconfinata con bestiame|Alcuni colleghi pagavano Alvan Fisher per dipingere gli animali nei loro quadri, tanto era bravo.
+127|Periferia di Parigi|Rousseau disse una volta a Picasso: «Siamo i due più grandi artisti di quest'epoca, tu nello stile egizio, io nello stile moderno».
+128|Rovine in un paesaggio roccioso|Nel 1635 Rosa lasciò la sua Napoli per Roma, il centro indiscusso dell'arte del Seicento, dove nasceva un nuovo tipo di pittura di paesaggio, segnato dagli effetti di luce e di atmosfera.
+129|Cacciatore e signore sul fiume Isar con veduta di Monaco|
+130|Herengracht, Amsterdam|Questo dipinto è la prima veduta di Amsterdam in cui un canale ha il posto principale. Tra pittoreschi viali alberati e splendidi palazzi, lo Herengracht (Canale dei Signori) era una delle vie d'acqua più importanti di Amsterdam.
+131|Le scogliere di Beg-ar-Fry, Saint-Jean-du-Doigt|Maxime Maufra fu all'inizio un artista dilettante, ma nel 1883 lasciò la carriera negli affari per dedicarsi solo alla pittura. Viaggiò per la Normandia e la Bretagna dipingendo marine e paesaggi.
+132|Canale in autunno (Gisors)|Le Sidaner dipingeva spesso a memoria invece che sul posto; i suoi colori smorzati, stesi a pennellate irregolari, danno ai quadri un effetto poetico, di sogno.
+135|La colombaia a Bellevue|Il metodo di Cézanne, che comprime lo spazio e semplifica le forme in figure geometriche appiattite, fu la base sia del Fauvismo sia del Cubismo.
+136|Monte Starr King, Yosemite|Bierstadt ebbe grande successo, si costruì una villa e la chiamò Malkasten, parola tedesca che significa «scatola dei colori».
+137|Madame Lerolle|La natura morta di rose ravviva la tavolozza, per il resto sobria, usata dall'artista in questo ritratto.
+138|Saint-Mammès, canale del Loing|Figlio di un ricco uomo d'affari britannico, Alfred Sisley nacque a Parigi e fece amicizia con i compagni Claude Monet, Auguste Renoir e Frédéric Bazille studiando nell'atelier di Charles Gleyre, nei primi anni 1860.
+139|Paesaggio|
+140|Paesaggio con Venere e Adone|Venere, dea dell'amore, non riesce a convincere il suo amante mortale Adone a non cacciare il cinghiale che alla fine lo ucciderà.|anni 1580
+141|Ester, Assuero e Aman|Al centro di questa scena biblica Steen mise elementi di una tipica natura morta olandese: un bicchiere «Roemer», un limone sbucciato a metà e un piatto di porcellana bianca e blu.
+142|Due pioppi nelle Alpilles presso Saint-Rémy|Nel periodo di Saint-Rémy Van Gogh dipinse 150 tele e fece circa 100 disegni. Dipingeva la natura come la vedeva, senza abbellirla, e sentiva che la pittura lo avrebbe aiutato a guarire dalla sua malattia.
+144|Lo stagno di Branch Hill, Hampstead|Nel 1820 Constable trovò un rifugio a Hampstead, dove fece 100 studi di nuvole; chiamava questo lavoro «skying», fare cieli.
+145|Paesaggio con cacciatori|Per arrotondare i guadagni da pittore, Jan Wijnants aveva anche una locanda.
+146|Utensili da cucina con porri, pesce e uova|Chardin era già famoso nel 1730, quando cominciò a dipingere piccole e spoglie nature morte di utensili da cucina.
+147|Salici e fattoria a Sainte-Catherine-lès-Arras|Corot cominciò a lavorare come mercante di stoffe, e il contatto con i colori e le trame dei tessuti lo aiutò a formarsi un fine senso estetico.
+148|Il bacio della Pace e della Giustizia|Le figure della Pace e della Giustizia rimandano forse al Salmo 85,10, mentre il paesaggio pastorale e sereno è descritto nel Salmo 85,12.
+149|Giovane donna con mandolino, ritratto di Louison Köhler|Bonvin era affascinato dal realismo delle nature morte olandesi, fiamminghe e spagnole del Seicento. Conosceva anche il movimento realista francese, uno stile molto schietto e diretto, con risvolti politici.
+150|Vecchio in preghiera|Verso la fine della vita Rembrandt affrontò i temi religiosi da un punto di vista intimo, e fece diverse opere forse destinate a una serie di Apostoli.|anni 1660 o dopo
+151|Lo stagno all'ingresso del bosco|La prima proprietaria nota di questo dipinto fu la duchessa vedova di Newcastle, nata Henrietta-Adela Hope, rimasta vedova del sesto duca Henry Pelham Alexander nel 1879.
+153|Giornata d'autunno al sole|-
+154|Bambini contadini che ballano|Questa scena di allegria rustica all'aperto fu dipinta probabilmente dal Maestro dei Béguins, un imitatore fiammingo dei fratelli Le Nain che sfruttò il loro successo a Parigi intorno agli anni 1650.|anni 1650
+155|La quercia||Ottocento
+156|Paesaggio con chiesa presso un torrente|Non si sa se Ruisdael vedesse nei suoi dipinti un commento sociale o morale: nessun documento del suo tempo dice come l'artista o i suoi committenti interpretassero le opere.
+157|Samuel Williams|Allston sperimentava ricette per i colori, e provò perfino a mescolare i pigmenti con latte scremato.
+158|L'artista nella sua stanza a Villa Medici, Roma|Nel 1817 Léon Cogniet vinse il Prix de Rome per la pittura di storia, che gli permise di vivere e lavorare in città per cinque anni. L'elmo, lo scudo e le spade a sinistra ricordano che Cogniet doveva mandare ogni anno a Parigi un quadro di storia da far giudicare.
+159|Paesaggio d'autunno con stagno||anni 1870-1880
+161|Paesaggio con contadino e il suo gregge|
+162|Un cielo d'inverno|In origine George Inness aveva dipinto una figura in piedi sul bordo sinistro dello stagno; poi la coprì di colore e oggi non si vede più.
+163|Veduta del golfo di Pozzuoli dalla Solfatara|A Napoli lo scrittore tedesco Johann Wolfgang von Goethe prese lezioni di pittura da Philipp Hackert; i loro incontri sono raccontati nel diario di viaggio di Goethe, «Italienische Reise» (Viaggio in Italia).
+164|Paesaggio invernale|Diversi studiosi hanno messo in dubbio l'attribuzione, perché Griffier di solito non dipingeva su rame e faceva soprattutto scene di caccia. Il quadro potrebbe derivare da una stampa, ma la fonte non è stata ancora trovata.
+165|Paesaggio presso Painesville||anni 1880 circa
+166|La Resurrezione di Cristo|Secondo la fede cristiana, tre giorni dopo la morte in croce Cristo risorse dai morti e salì al cielo. L'interpretazione di König di questo tema tradizionale usa colori vivaci e pose esplosive per esprimere la forza dell'evento.
+168|Le cascate di Tivoli|Probabilmente la prima opera importante di Vernet durante gli studi a Roma, questo paesaggio mostra già il suo stile inconfondibile. Vernet preferiva i soggetti marini, per i quali è ricordato, e anche qui l'acqua è un tema centrale.
+169|Rovine di un'antica città|Il dipinto mostra una scena immaginaria: un'antica città in rovina, immersa nella luce nostalgica del crepuscolo.
+170|Madonna col Bambino, santi e donatori|Le due figure inginocchiate a mani giunte sono probabilmente i donatori che commissionarono il dipinto.
+172|Veduta di un lago|-|anni 1830 circa
+173|Cacciatori presso delle rovine|Weenix visse a Roma per cinque anni e dipinse paesaggi all'italiana invece di soggetti locali olandesi. La luce chiara, l'architettura classica e gli abiti dall'aria esotica delle figure mostrano questo interesse per i paesaggi stranieri.
+174|Montclair, New Jersey|
+175|Sacra Famiglia con un pastore|In questa immagine della Sacra Famiglia, Giuseppe e Maria si chinano ad ammirare Gesù Bambino, mentre un pastore guarda appoggiato al bastone. Prima di dipingerla Battista visitò Roma e studiò a lungo le opere di Raffaello.|inizio anni 1520
+178|Contadini che attraversano un ruscello|Il dipinto è tipico dello stile di Jan Siberechts ad Anversa, con scene di guadi che i contadini attraversano con il bestiame. I contadini portano abiti semplici ma dai colori vivaci e risaltano sul verde freddo del paesaggio.
+179|Le rive della Marna a Charenton|
+180|Madonna col Bambino|La Madonna e il Bambino appaiono a mezza figura, seduti davanti a una parete scura. Il corpo del Bambino è in ombra mentre si volta a guardare la madre.
+181|Diana e le sue ninfe|
+182|Pastori addormentati|

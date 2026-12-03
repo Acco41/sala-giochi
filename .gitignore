@@ -1,0 +1,7 @@
+build/
+*.apk
+*.idsig
+*.jks
+tools/cache/
+kenney_furniture-kit/
+__pycache__/

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 6 and 7. Android 8 and up use drawable-anydpi-v26/ic.xml. The cards are enlarged because no mask crops the edge here. -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/ic_felt" />
+    <item android:drawable="@drawable/ic_cards" android:left="-16dp" android:top="-16dp" android:right="-16dp" android:bottom="-16dp" />
+</layer-list>
